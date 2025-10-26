@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "prompt": "What is the first letter of the Greek alphabet?",
+      "answer": "alpha",
+      "hint": "Starts with A"
+    },
+    {
+      "prompt": "What is the second letter of the Greek alphabet?",
+      "answer": "beta",
+      "hint": "Greek letter commonly used in software testing"
+    },
+    {
+      "prompt": "What type of radiation shares its name with a Greek letter?",
+      "answer": "gamma",
+      "hint": "Third letter of Greek alphabet, high energy radiation"
+    }
+  ]
+}
